@@ -1,0 +1,26 @@
+matrix (79, 1366)
+== 1. reproduction (expect Saanen 13, Bezoar 13)
+G1_BDG_Bengal 0
+G2_Pakistan 0
+G3_EastAsia 0
+G4_Boer 0
+G5_Saanen 13
+G6_Bezoar 13
+distinct: 20
+
+== 2. label permutation (500): loci passing, BBG-sized vs Saanen-/Bezoar-sized
+G5_Saanen mean 0.01 95th pct 0.0 max 1 P(>=obs) 0.0
+G6_Bezoar mean 0.01 95th pct 0.0 max 1 P(>=obs) 0.0
+
+== 3. BBG down-sampled to comparator size (200 draws): median [min-max] loci, overlap with full-data loci
+G5_Saanen n_BBG=9 0.0 [0, 4] | median of the full-data loci recovered: 0.0 of 13
+G6_Bezoar n_BBG=10 0.0 [0, 6] | median of the full-data loci recovered: 0.0 of 13
+
+== 4. leave-one-project-out, Saanen: loci (of the full-data set) still significant
+drop PRJEB25062 (n left 8) -> significant 16 | of full-data loci still significant: 12 of 13
+drop PRJEB31857 (n left 8) -> significant 16 | of full-data loci still significant: 12 of 13
+drop PRJEB37122 (n left 8) -> significant 15 | of full-data loci still significant: 12 of 13
+drop PRJEB50463 (n left 8) -> significant 15 | of full-data loci still significant: 12 of 13
+drop PRJEB5166 (n left 8) -> significant 17 | of full-data loci still significant: 12 of 13
+drop PRJNA310684 (n left 7) -> significant 10 | of full-data loci still significant: 8 of 13
+drop PRJNA399234 (n left 7) -> significant 9 | of full-data loci still significant: 9 of 13
