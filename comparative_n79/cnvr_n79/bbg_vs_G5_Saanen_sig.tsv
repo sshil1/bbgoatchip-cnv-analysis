@@ -1,0 +1,14 @@
+cnvr	locus	type	size_kb	n_BBG	n_grp	freq_BBG	freq_grp	fdr	direction	genes
+217	NC_030810.1:66506001-66618000	deletion	112	4	9	0.18	1.0	6.9e-03	lower_in_BBG	LOC102186299(guanylate-binding protein);LOC102174832(guanylate-binding protein)
+345	NC_030811.1:119387001-119406000	deletion	19	0	7	0.0	0.78	3.7e-03	lower_in_BBG	
+436	NC_030812.1:118166001-118218000	deletion	52	0	6	0.0	0.67	1.4e-02	lower_in_BBG	BRD1;LOC102184901(C-type lectin domain fami)
+596	NC_030814.1:99063001-99183000	deletion	120	18	0	0.82	0.0	6.9e-03	higher_in_BBG	LOC102183231(LOW QUALITY PROTEIN: olfa);LOC102180663(LOW QUALITY PROTEIN: adhe)
+710	NC_030815.1:101918001-101954000	deletion	36	0	6	0.0	0.67	1.4e-02	lower_in_BBG	LOC102169183(major allergen Equ c 1 is)
+1088	NC_030822.1:922001-1031000	deletion	109	17	0	0.77	0.0	1.4e-02	higher_in_BBG	LOC102168475(olfactory receptor 5AN1-l);LOC102173289(olfactory receptor 5AN1-l);LOC102168904(LOW QUALITY PROTEIN: olfa);LOC102177738(olfactory receptor 5AN1-l)
+1439	NC_030828.1:22856001-22893000	deletion	37	2	7	0.09	0.78	4.4e-02	lower_in_BBG	LOC108638538(tumor necrosis factor rec);LOC108638471(myeloid-associated differ)
+1649	NC_030833.1:48494001-48551000	deletion	57	0	7	0.0	0.78	3.7e-03	lower_in_BBG	LOC106503891(cytochrome P450 2C31)
+1932	NC_030812.1:18450001-18474000	duplication	24	19	0	0.86	0.0	3.7e-03	higher_in_BBG	
+1983	NC_030812.1:118169001-118213000	duplication	44	20	0	0.91	0.0	3.7e-03	higher_in_BBG	LOC102184901(C-type lectin domain fami)
+2143	NC_030816.1:74434001-74470000	duplication	36	1	7	0.05	0.78	1.4e-02	lower_in_BBG	LOC108636740(LOW QUALITY PROTEIN: low-)
+2523	NC_030828.1:18964001-19204000	duplication	240	16	0	0.73	0.0	2.8e-02	higher_in_BBG	LOC108633276(myeloid-associated differ);LOC108638488(myeloid-associated differ);LOC108638532(myeloid-associated differ);LOC102175848(LOW QUALITY PROTEIN: myel);LOC102176116(myeloid-associated differ);LOC102174020(myeloid-associated differ)
+2568	NC_030829.1:51582001-51718000	duplication	136	0	7	0.0	0.78	3.7e-03	lower_in_BBG	SPINK8;NME6;MAP34-B;LOC102169231(cathelicidin-1);BAC7.5;BAC5

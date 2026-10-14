@@ -1,0 +1,62 @@
+ID	Group	BioSample	name	breed	organism	geo
+SRR5803153	G1_BDG_Bengal	SRS2230783	E41	Bengal goat	Capra hircus	
+SRR5803155	G1_BDG_Bengal	SRS2230779	B143	Black Bengal	Capra hircus	
+SRR8237098	G1_BDG_Bengal	SRS4072061	BBG3	Black Bengal goat	Capra hircus	
+SRR8237571	G1_BDG_Bengal	SRS4072516	BBG4	Black Bengal goat	Capra hircus	
+SRR8238774	G1_BDG_Bengal	SRS4073330	BBG1	Black Bengal goat	Capra hircus	
+SRR8240157	G1_BDG_Bengal	SRS4074570	BBG2	Black Bengal goat	Capra hircus	
+PKCH-THA-0003	G2_Pakistan	ERS4424752	PKCH-THA-0003		Capra hircus	Pakistan
+PKCH-NAC-0012	G2_Pakistan	ERS10204966	PKCH-NAC-0012		Capra hircus	Pakistan
+PKCH-KAM-0006	G2_Pakistan	ERS4424740	PKCH-KAM-0006		Capra hircus	Pakistan
+PKCH-BRI-0014	G2_Pakistan	ERS4424730	PKCH-BRI-0014		Capra hircus	Pakistan
+PKCH-KHU-0002	G2_Pakistan	ERS10204957	PKCH-KHU-0002		Capra hircus	Pakistan
+PKCH-DDP-0506	G2_Pakistan	ERS10204953	PKCH-DDP-0506		Capra hircus	Pakistan
+SRR5803152	G2_Pakistan	SRS2230785	H21	Beetal Black	Capra hircus	
+PKCH-DAM-0007	G2_Pakistan	ERS10204947	PKCH-DAM-0007		Capra hircus	Pakistan
+PKCH-TED-0006	G2_Pakistan	ERS4424748	PKCH-TED-0006		Capra hircus	Pakistan
+SRR5803149	G2_Pakistan	SRS2230792	H666	Barbari goat	Capra hircus	
+PKCH-ANG-0505	G2_Pakistan	ERS10204939	PKCH-ANG-0505		Capra hircus	Pakistan
+PKCH-PAT-0025	G2_Pakistan	ERS4424743	PKCH-PAT-0025		Capra hircus	Pakistan
+PKCH-KAC-0001	G2_Pakistan	ERS4424731	PKCH-KAC-0001		Capra hircus	Pakistan
+PKCH-NAC-0006	G2_Pakistan	ERS10204962	PKCH-NAC-0006		Capra hircus	Pakistan
+PKCH-KHU-0005	G2_Pakistan	ERS10204958	PKCH-KHU-0005		Capra hircus	Pakistan
+SRR6246091	G3_EastAsia	SRS2672806	Meat_LZ5	Leizhou goat	Capra hircus	
+SRR5803163	G3_EastAsia	SRS2230711	Wme02-3	Longlin goat Wme02-3	Capra hircus	
+SRR1265928	G3_EastAsia	SRS598551	J11_007	J11_007	Capra hircus	
+SRR10083585	G3_EastAsia	SRS5360295	H-19	JiningGrey Goat	Capra hircus	
+SRR6246086	G3_EastAsia	SRS2672805	Meat_LZ2	Leizhou goat	Capra hircus	
+SRR5803158	G3_EastAsia	SRS2230710	Wme01-3	Longlin goat Wme01-3	Capra hircus	
+SRR1265929	G3_EastAsia	SRS598552	J11_008	J11_008	Capra hircus	
+SRR10083608	G3_EastAsia	SRS5360272	H-15	JiningGrey Goat	Capra hircus	
+SRR6246085	G3_EastAsia	SRS2672808	Meat_LZ3	Leizhou goat	Capra hircus	
+SRR5803165	G3_EastAsia	SRS2230738	xme02-6	Longlin goat xme02-6	Capra hircus	
+NZCH-BOE-0295	G4_Boer	ERS3357846	NZCH-BOE-0295		Capra hircus	New Zealand
+ZWCH-BOE-0322	G4_Boer	ERS3357919	ZWCH-BOE-0322		Capra hircus	Zimbabwe
+TZCH-BOE-0315	G4_Boer	ERS3357855	TZCH-BOE-0315		Capra hircus	Tanzania
+CHCH-BOE-0229	G4_Boer	ERS4425006	CHCH-BOE-0229		Capra hircus	Switzerland
+AUCH-BOE-0023	G4_Boer	ERS4425013	AUCH-BOE-0023		Capra hircus	Australia
+ERR2309135	G4_Boer	ERS2212988	Korea_Boer_2		Capra hircus	
+ZWCH-BOE-0327	G4_Boer	ERS3357920	ZWCH-BOE-0327		Capra hircus	Zimbabwe
+NZCH-BOE-0293	G4_Boer	ERS3357845	NZCH-BOE-0293		Capra hircus	New Zealand
+TZCH-BOE-0314	G4_Boer	ERS3357854	TZCH-BOE-0314		Capra hircus	Tanzania
+CHCH-BOE-0161	G4_Boer	ERS4425005	CHCH-BOE-0161		Capra hircus	Switzerland
+SRR6246098	G5_Saanen	SRS2672796	Dairy_SN3	Saanen goat	Capra hircus	
+TZCH-SAA-0175	G5_Saanen	ERS3357900	TZCH-SAA-0175		Capra hircus	Tanzania
+SRR11076279	G5_Saanen	SRS6138052	SAN057	Saanen goat	Capra hircus	
+FRCH-SAA-0041	G5_Saanen	ERS4424925	FRCH-SAA-0041		Capra hircus	France
+ITCH-SA-0002	G5_Saanen	ERS389778	ITCH-SA-0002		Capra hircus	
+RUCH-SAA-0012	G5_Saanen	ERS10204968	RUCH-SAA-0012		Capra hircus	Russia
+ERR2309127	G5_Saanen	ERS2212980	Korea_Saanen_4		Capra hircus	
+SRR6246095	G5_Saanen	SRS2672799	Dairy_SN2	Saanen goat	Capra hircus	
+SRR11076272	G5_Saanen	SRS6138059	SAN126	Saanen goat	Capra hircus	
+TZCH-SAA-0173	G5_Saanen	ERS3357899	TZCH-SAA-0173		Capra hircus	Tanzania
+IRCA-M7-5041	G6_Bezoar	ERS419577	IRCA-M7-5041		Capra aegagrus	Iran
+IRCA-N8-5141	G6_Bezoar	ERS419576	IRCA-N8-5141		Capra aegagrus	Iran
+IRCA-M7-5147	G6_Bezoar	ERS419578	IRCA-M7-5147		Capra aegagrus	Iran
+IRCA-G2-0568	G6_Bezoar	ERS239013	IRCA-G2-0568		Capra aegagrus	Iran
+IRCA-N8-0006	G6_Bezoar	ERS239025	IRCA-N8-0006		Capra aegagrus	Iran
+IRCA-G2-5065	G6_Bezoar	ERS347739	IRCA-G2-5065		Capra aegagrus	Iran
+IRCA-G2-5063	G6_Bezoar	ERS239015	IRCA-G2-5063		Capra aegagrus	Iran
+IRCA-C3-1001	G6_Bezoar	ERS239007	IRCA-C3-1001		Capra aegagrus	Iran
+IRCA-I6-5237	G6_Bezoar	ERS239019	IRCA-I6-5237		Capra aegagrus	Iran
+IRCA-F2-5066	G6_Bezoar	ERS239010	IRCA-F2-5066		Capra aegagrus	Iran
