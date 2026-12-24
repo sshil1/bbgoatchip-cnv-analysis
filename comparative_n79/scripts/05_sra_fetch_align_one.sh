@@ -1,24 +1,27 @@
 #!/usr/bin/env bash
 # 05_sra_fetch_align_one.sh <ID>
 set -euo pipefail
-ID=$1; T=${THREADS:-12}; REF=/data/db/reference/goat_ARS1.fna
+ID=${1:-}
+if [[ ! $ID =~ ^[A-Za-z0-9][A-Za-z0-9_.-]*$ ]]; then echo "invalid sample ID: refusing to run" >&2; exit 2; fi
+T=${THREADS:-12}; REF=/data/db/reference/goat_ARS1.fna
 TGT=${TARGET:-8}; RAW_X=${RAW_X:-11}; G=2.92e9
 FASTP=$(command -v fastp || echo /opt/conda/envs/amr_pipeline/bin/fastp)
 PIGZ=$(command -v pigz || echo "gzip -1")
 PREFETCH=/opt/conda/envs/sra_tools/bin/prefetch
 FQDUMP=/opt/conda/envs/sra_tools/bin/fasterq-dump
 BASE=/data/bbg_comparative; RUNS=$BASE/runs_panel72.tsv
-W=$BASE/public_wgs/$ID; mkdir -p $W; cd $W
+W=$BASE/public_wgs/$ID; mkdir -p "$W"; cd "$W"
 SRACACHE=$BASE/sra_cache; mkdir -p $SRACACHE
-[ -s $ID.8x.bam.bai ] && { echo "$ID already done"; exit 0; }
+[ -s "$ID.8x.bam.bai" ] && { echo "$ID already done"; exit 0; }
 
 TOT=$(awk -F'\t' -v id=$ID '$1==id{s+=$6}END{print s}' $RUNS)
 FRAC=$(awk -v b=$TOT -v x=$RAW_X -v g=$G 'BEGIN{f=x*g/b; if(f>0.9)f=1; printf "%.4f",f}')
 echo "[$(date +%T)] $ID total=$TOT bases depth=$(awk -v b=$TOT -v g=$G 'BEGIN{printf "%.1f",b/g}')x fraction=$FRAC"
 
-grep -P "^$ID\t" $RUNS | while IFS=$'\t' read -r _ GRP S RUN LAY BC FQ; do
+awk -F'\t' -v id="$ID" '$1==id' "$RUNS" | while IFS=$'\t' read -r _ GRP S RUN LAY BC FQ; do
   [ -s $RUN.run.bam ] && continue
 
+  if [[ ! $RUN =~ ^[A-Za-z0-9][A-Za-z0-9_.-]*$ ]]; then echo "invalid run accession in $RUNS: $RUN" >&2; exit 2; fi
   SRADIR=$SRACACHE/$RUN
   if [ ! -s $SRADIR/$RUN.sra ]; then
     echo "[$(date +%T)] $RUN: prefetch starting"
@@ -30,9 +33,9 @@ grep -P "^$ID\t" $RUNS | while IFS=$'\t' read -r _ GRP S RUN LAY BC FQ; do
     TMPFQ=$BASE/tmp_fasterq/$RUN; mkdir -p $TMPFQ
     echo "[$(date +%T)] $RUN: fasterq-dump starting"
     $FQDUMP --split-files -e $T -t $TMPFQ -O $W $SRADIR/$RUN.sra
-    rm -rf $TMPFQ
+    rm -rf -- "$TMPFQ"
   fi
-  rm -rf $SRADIR
+  rm -rf -- "$SRADIR"
 
   if [ "$FRAC" != "1.0000" ]; then
     n1=$(( $(wc -l < $R1) / 4 ))
